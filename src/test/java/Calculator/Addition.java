@@ -14,10 +14,6 @@ public class Addition {
         driver.get("https://www.theonlinecalculator.com/");
         Thread.sleep(2000);
 
-
-
-
-
         WebElement Number = driver.findElement(By.xpath("//input[@value='7']"));
         Number.click();
         Thread.sleep(2000);
@@ -34,13 +30,13 @@ public class Addition {
         equalTo.click();
         Thread.sleep(2000);
 
-
-
-
-
         WebElement result = driver.findElement(By.xpath("//input[@id='display']"));
         System.out.println(result.getAttribute("value"));
         Thread.sleep(2000);
+
+
+
+
 
 
         driver.quit();
