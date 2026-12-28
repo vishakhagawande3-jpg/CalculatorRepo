@@ -31,6 +31,7 @@ public class Addition {
         equalTo.click();
         Thread.sleep(2000);
 
+
         WebElement result = driver.findElement(By.xpath("//input[@id='display']"));
         System.out.println(result.getAttribute("value"));
         Thread.sleep(2000);
