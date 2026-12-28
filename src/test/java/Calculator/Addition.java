@@ -15,6 +15,9 @@ public class Addition {
         Thread.sleep(2000);
 
 
+
+
+
         WebElement Number = driver.findElement(By.xpath("//input[@value='7']"));
         Number.click();
         Thread.sleep(2000);
@@ -30,6 +33,9 @@ public class Addition {
         WebElement equalTo = driver.findElement(By.xpath("//input[@value='=']"));
         equalTo.click();
         Thread.sleep(2000);
+
+
+
 
 
         WebElement result = driver.findElement(By.xpath("//input[@id='display']"));
