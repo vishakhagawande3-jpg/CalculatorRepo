@@ -36,6 +36,10 @@ public class Calculatorpage
     @FindBy(xpath = "//input[@name='multiply']")
     private WebElement multiplyButton;
 
+
+    //vishaaaaa
+
+
     @FindBy(xpath = "//input[@name='divide']")
     private WebElement divideButton;
 
