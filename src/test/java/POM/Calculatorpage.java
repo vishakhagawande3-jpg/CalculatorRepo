@@ -17,6 +17,10 @@ public class Calculatorpage
 
     private WebDriver driver;
     private SoftAssert softAssert;
+
+    //vishaka
+
+
     private WebDriverWait wait;
 
     // Private Variables - Declaration
