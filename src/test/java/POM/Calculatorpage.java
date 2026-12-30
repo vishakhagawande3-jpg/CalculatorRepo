@@ -18,9 +18,6 @@ public class Calculatorpage
     private WebDriver driver;
     private SoftAssert softAssert;
 
-    //vishaka
-
-
     private WebDriverWait wait;
 
     // Private Variables - Declaration
@@ -35,10 +32,6 @@ public class Calculatorpage
 
     @FindBy(xpath = "//input[@name='multiply']")
     private WebElement multiplyButton;
-
-
-    //vishaaaaa
-
 
     @FindBy(xpath = "//input[@name='divide']")
     private WebElement divideButton;
@@ -56,6 +49,7 @@ public class Calculatorpage
     @FindBy(xpath = "//input[@id='display']")
     private WebElement result;
 
+//vishakhaaaaaaaaaaaaaaaaaaaaaaaaaaa
 
     // Public Constructor - Initialize the Variable
     public Calculatorpage(WebDriver driver)
