@@ -15,6 +15,10 @@ import java.time.Duration;
 public class Calculatorpage
 {
 
+
+
+
+    
     private WebDriver driver;
     private SoftAssert softAssert;
     private WebDriverWait wait;
